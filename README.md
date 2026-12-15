@@ -4,7 +4,7 @@ Ce repo contient les **workflows GitHub Actions réutilisables** de l'organisati
 
 | Fichier | Utilisé par | Ce qu'il fait |
 |---|---|---|
-| `.github/workflows/ci-back.yml` | users, fidelity, statistiques, commande, catalogue | Java 21 → `mvn package` (compilation + tests + jar) → build de l'image → push sur GHCR |
+| `.github/workflows/ci-back.yml` | users, fidelity, statistiques, commande, catalogue, gateway | Java 21 → `mvn package` (compilation + tests + jar) → build de l'image → push sur GHCR |
 | `.github/workflows/ci-front.yml` | front | Node 22 → `npm ci` → lint → tests → `npm run build` → build de l'image → push sur GHCR |
 
 ---
